@@ -6,5 +6,6 @@
 int main()
 {
     int i = 5;
+    //hghfg
     std::cout << "ваывпфваопвлофпрHello World!\n";
 }
